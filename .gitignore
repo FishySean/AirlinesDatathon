@@ -1,0 +1,15 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# 大模型文件不提交（超过 GitHub 100MB 限制），clone 后需运行 train_models.py 生成
+backend/models/*.pkl
+
+# OS
+.DS_Store
+
+# 大 CSV 不提交，clone 后请自行放入 data/
+data/*.csv

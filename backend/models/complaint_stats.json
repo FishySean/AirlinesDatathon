@@ -1,0 +1,173 @@
+{
+  "Alaska Airlines": {
+    "q1_total": 435,
+    "monthly_trend": [
+      179,
+      100,
+      87,
+      69
+    ]
+  },
+  "Allegiant Air": {
+    "q1_total": 263,
+    "monthly_trend": [
+      99,
+      53,
+      60,
+      51
+    ]
+  },
+  "American Airlines": {
+    "q1_total": 4102,
+    "monthly_trend": [
+      1053,
+      769,
+      1051,
+      1229
+    ]
+  },
+  "Avelo Airlines": {
+    "q1_total": 92,
+    "monthly_trend": [
+      29,
+      14,
+      25,
+      24
+    ]
+  },
+  "Breeze Airways": {
+    "q1_total": 119,
+    "monthly_trend": [
+      28,
+      16,
+      36,
+      39
+    ]
+  },
+  "Contour Airlines": {
+    "q1_total": 21,
+    "monthly_trend": [
+      5,
+      8,
+      0,
+      8
+    ]
+  },
+  "Delta Air Lines": {
+    "q1_total": 1615,
+    "monthly_trend": [
+      516,
+      312,
+      371,
+      416
+    ]
+  },
+  "Frontier Airlines": {
+    "q1_total": 2062,
+    "monthly_trend": [
+      508,
+      361,
+      560,
+      633
+    ]
+  },
+  "Hawaiian Airlines": {
+    "q1_total": 162,
+    "monthly_trend": [
+      54,
+      36,
+      31,
+      41
+    ]
+  },
+  "JetBlue Airways": {
+    "q1_total": 1060,
+    "monthly_trend": [
+      297,
+      214,
+      280,
+      269
+    ]
+  },
+  "LynxAir": {
+    "q1_total": 11,
+    "monthly_trend": [
+      0,
+      6,
+      5,
+      0
+    ]
+  },
+  "Silver Airways": {
+    "q1_total": 58,
+    "monthly_trend": [
+      15,
+      11,
+      18,
+      14
+    ]
+  },
+  "Mokulele Airlines": {
+    "q1_total": 5,
+    "monthly_trend": [
+      0,
+      0,
+      5,
+      0
+    ]
+  },
+  "Southern Airways Express": {
+    "q1_total": 10,
+    "monthly_trend": [
+      0,
+      0,
+      5,
+      5
+    ]
+  },
+  "Southwest Airlines": {
+    "q1_total": 855,
+    "monthly_trend": [
+      289,
+      147,
+      219,
+      200
+    ]
+  },
+  "Spirit Airlines": {
+    "q1_total": 1599,
+    "monthly_trend": [
+      466,
+      302,
+      452,
+      379
+    ]
+  },
+  "Sun Country Airlines": {
+    "q1_total": 58,
+    "monthly_trend": [
+      16,
+      11,
+      17,
+      14
+    ]
+  },
+  "United Airlines": {
+    "q1_total": 2572,
+    "monthly_trend": [
+      895,
+      525,
+      532,
+      620
+    ]
+  },
+  "Other U.S. Airlines": {
+    "q1_total": 77,
+    "monthly_trend": [
+      29,
+      21,
+      7,
+      20
+    ]
+  }
+}
